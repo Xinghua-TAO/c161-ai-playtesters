@@ -1,0 +1,36 @@
+# Running the 40 AI trials
+
+## Before the first trial
+
+1. In ChatGPT, open **Settings → Personalization** and turn **off** "Reference saved memories"
+   and "Reference chat history". Then no trial can see an earlier game or rating.
+2. Note the model ChatGPT shows for agent mode. It goes in the `model` column of
+   `data/ai_scores.csv`.
+
+## Each trial (follow `data/ai_run_order.csv` from run_order 1 to 40)
+
+1. Start a **new chat** and switch on **agent mode**.
+2. Paste the prompt from [`PROMPT.md`](PROMPT.md), with this row's `session_id` and `url` filled in.
+3. Wait until the agent finishes. If it asks something, send only the fixed reply in `PROMPT.md`.
+4. Check that the answer ends with the `SCORES:` line. If the game didn't load, or the agent
+   didn't really play, write that down. Then run the trial again in another new chat, using the
+   same session ID with `-retry` added (for example `2048-cb0c-T3-retry`). Report both runs.
+5. Copy the chat's **Share** link and keep it with the session ID.
+
+The original and the modified trials are interleaved in a random order (seed 161), so a
+change in the agent over the days of testing can't line up with one version.
+
+## After the last trial: save the conversation logs
+
+1. Go to **Settings → Data controls → Export data**. ChatGPT e-mails a zip that contains `conversations.json`.
+2. Run
+
+   ```bash
+   python3 tools/extract_chatgpt_logs.py path/to/conversations.json --model "<model shown in ChatGPT>"
+   ```
+
+   It finds the chats whose prompt starts with `Playtest session ID:`, then:
+   - writes each one to `agent/chatgpt_logs/<session_id>.md`, with every instruction and response;
+   - fills `data/ai_scores.csv` with the three ratings parsed from the `SCORES:` line.
+
+   No other chats from the export are copied.

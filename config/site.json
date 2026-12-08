@@ -1,0 +1,38 @@
+{
+  "base_url": "https://xinghua-tao.github.io/c161-ai-playtesters/",
+  "note": "Neutral version codes used in public URLs so players and the AI agent cannot tell which version is the original.",
+  "games": [
+    {
+      "id": "water-sort",
+      "name": "Water Sort",
+      "codes": {
+        "original": "32b1",
+        "modified": "bd2c"
+      }
+    },
+    {
+      "id": "gem-match",
+      "name": "Gem Match",
+      "codes": {
+        "original": "fd4a",
+        "modified": "d4d8"
+      }
+    },
+    {
+      "id": "2048",
+      "name": "2048",
+      "codes": {
+        "original": "cb0c",
+        "modified": "f82f"
+      }
+    },
+    {
+      "id": "retroban",
+      "name": "Retroban (Sokoban)",
+      "codes": {
+        "original": "ae0e",
+        "modified": "ab72"
+      }
+    }
+  ]
+}

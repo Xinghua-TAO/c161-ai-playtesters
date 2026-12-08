@@ -1,0 +1,6 @@
+_site/
+.DS_Store
+__pycache__/
+# never commit secrets or participants' real names
+.env
+*name*map*
