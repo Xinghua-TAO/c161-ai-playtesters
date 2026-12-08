@@ -9,6 +9,7 @@ its scores. Replaced runs stay in `agent/chatgpt_logs/` and are left out of the 
 | 1 | water-sort-32b1-T1 | Ran before the per-session `?s=` URL parameter existed (URL without `?s=`). It was the first visit to this version in the ChatGPT Work browser, so there was no saved data, and the game started at level 1. | Kept. |
 | 2 | (no ID) | The prompt was pasted without its first line (`Playtest session ID: ...`). | Not used. Rerun. |
 | 2 | 2048-f82f-T1 | The game opened on the unfinished board from the run above (194 moves, 2,588 points). The ChatGPT Work cloud browser keeps website data between chats, so that run's saved game was restored. The trial did not start from a fresh game. | Not used. Fixed the hosting script: saved data is now kept separately for each `?s=` session ID, and every trial URL carries its own ID. Rerun as `2048-f82f-T1-retry`. |
+| 5 | 2048-f82f-T2 | ChatGPT Work's browser session was cancelled after about 60 s (18 moves). The agent declined to rate and wrote `SCORES: engagement=0; functionality=0; continue=0`. | Not used. Rerun as `2048-f82f-T2-retry`. |
 
 ## Notes (not deviations; kept and analysed as normal)
 
