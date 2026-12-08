@@ -12,3 +12,6 @@ water-sort,modified,Trial 1,water-sort-bd2c-T1,9,False,,8,8,8,24,ChatGPT Work,20
 retroban,original,Trial 2,retroban-ae0e-T2,10,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T2.md,copied from ChatGPT interface
 2048,modified,Trial 3,2048-f82f-T3,11,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T3.md,copied from ChatGPT interface
 gem-match,original,Trial 1,gem-match-fd4a-T1,12,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T1.md,copied from ChatGPT interface
+2048,modified,Trial 4,2048-f82f-T4,13,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T4.md,copied from ChatGPT interface
+gem-match,modified,Trial 2,gem-match-d4d8-T2,14,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T2.md,copied from ChatGPT interface
+2048,original,Trial 3,2048-cb0c-T3,15,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T3.md,copied from ChatGPT interface
