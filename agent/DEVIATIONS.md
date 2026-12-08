@@ -13,6 +13,7 @@ its scores. Replaced runs stay in `agent/chatgpt_logs/` and are left out of the 
 | 27 | 2048-cb0c-T4 | The game opened on a saved, unfinished game already at 1,060 points. A saved game under this `?s=` ID can only come from an earlier chat with the same prompt, most likely one cut off by the usage limit (as in Run 29). | Not used. Rerun as `2048-cb0c-T4-retry`. |
 | 29 | 2048-cb0c-T5 (1st chat) | The ChatGPT Work usage limit cut the run off. No ratings were given. | Not used. |
 | 29 | 2048-cb0c-T5 (2nd chat) | The same prompt was pasted again into a new chat. The game opened on the 1st chat's saved, unfinished game (48 moves, 320 points), because both chats used the same `?s=` session ID. | Not used. Rerun as `2048-cb0c-T5-retry`. From now on, a cut-off run is always rerun with a new `-retry` ID. |
+| 30 | water-sort-bd2c-T5 | The agent started at level 6 ("I cleared levels 6–9"). Levels 1–5 had been cleared by an earlier chat with the same prompt and were kept as saved progress under this `?s=` ID. | Not used. Rerun as `water-sort-bd2c-T5-retry`. |
 
 ## Notes (not deviations; kept and analysed as normal)
 
