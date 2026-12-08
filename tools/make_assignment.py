@@ -48,7 +48,7 @@ def main():
         trials.append({"run_order": i, "game": game["id"], "version": version,
                        "trial": f"Trial {seen[key]}",
                        "session_id": f"{game['id']}-{code}-T{seen[key]}",
-                       "url": f"{cfg['base_url']}v/{game['id']}/{code}/"})
+                       "url": f"{cfg['base_url']}v/{game['id']}/{code}/?s={game['id']}-{code}-T{seen[key]}"})
     with open(ROOT / "data" / "ai_run_order.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["run_order", "session_id", "game", "version", "trial", "url"])
         w.writeheader()

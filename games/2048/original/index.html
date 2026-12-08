@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>/* playtest hosting (both versions): keep each game version's saved data separate on the shared site */(function(ns){try{var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;P.getItem=function(k){return g.call(this,ns+k)};P.setItem=function(k,v){return s.call(this,ns+k,v)};P.removeItem=function(k){return r.call(this,ns+k)}}catch(e){}})("pt:2048/original:");</script>
+<script>/* playtest hosting (both versions): keep saved data separate per game version and per session (?s=...) on the shared site */(function(ns){try{ns+=(new URLSearchParams(location.search).get("s")||"")+":";var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;P.getItem=function(k){return g.call(this,ns+k)};P.setItem=function(k,v){return s.call(this,ns+k,v)};P.removeItem=function(k){return r.call(this,ns+k)}}catch(e){}})("pt:2048/original:");</script>
   <meta charset="utf-8">
   <title>2048 Original | Hanazar Products</title>
 

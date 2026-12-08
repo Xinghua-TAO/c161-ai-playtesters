@@ -66,7 +66,10 @@ Participants are identified only as P01–P06 in this repository.
 **AI.** **ChatGPT Work**, OpenAI's agent in ChatGPT. It plays the game in its own cloud browser with mouse and
 keyboard. That makes 4 games × 2 versions × 5 independent trials = 40 trials. Each trial was
 a new chat with ChatGPT memory turned off ("Enable memory" off) and no custom instructions,
-so no gameplay or rating carried over. Trials ran in a shuffled order (`data/ai_run_order.csv`). The prompt is in
+so no gameplay or rating carried over. Each trial's URL also carries its own session ID (`?s=`), so it starts with clean saved
+game data. This matters because the ChatGPT Work cloud browser keeps website data between chats.
+Trials ran in a shuffled order (`data/ai_run_order.csv`). Reruns and other deviations are logged in
+`agent/DEVIATIONS.md`. The prompt is in
 `agent/PROMPT.md`, and the full logs are in `agent/chatgpt_logs/`.
 
 **Independence of agents.** The game modifications were made with **Claude Code (Claude Opus 5.5)**.

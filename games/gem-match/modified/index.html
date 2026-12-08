@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>/* playtest hosting (both versions): keep each game version's saved data separate on the shared site */(function(ns){try{var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;P.getItem=function(k){return g.call(this,ns+k)};P.setItem=function(k,v){return s.call(this,ns+k,v)};P.removeItem=function(k){return r.call(this,ns+k)}}catch(e){}})("pt:gem-match/modified:");</script>
+<script>/* playtest hosting (both versions): keep saved data separate per game version and per session (?s=...) on the shared site */(function(ns){try{ns+=(new URLSearchParams(location.search).get("s")||"")+":";var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;P.getItem=function(k){return g.call(this,ns+k)};P.setItem=function(k,v){return s.call(this,ns+k,v)};P.removeItem=function(k){return r.call(this,ns+k)}}catch(e){}})("pt:gem-match/modified:");</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gem Match</title>

@@ -53,8 +53,8 @@ def build():
         for g in games:
             r = next(x for x in rows if x["participant_id"] == pid and x["game"] == g["id"])
             plan.append({"game": g["id"], "name": g["name"],
-                         "versions": [{"pos": 1, "code": r["first_code"], "url": f"../v/{g['id']}/{r['first_code']}/"},
-                                      {"pos": 2, "code": r["second_code"], "url": f"../v/{g['id']}/{r['second_code']}/"}]})
+                         "versions": [{"pos": 1, "code": r["first_code"], "url": f"../v/{g['id']}/{r['first_code']}/?s={pid}"},
+                                      {"pos": 2, "code": r["second_code"], "url": f"../v/{g['id']}/{r['second_code']}/?s={pid}"}]})
         (OUT / "play" / f"{pid}.html").write_text(participant_page(pid, plan))
 
     links = "\n".join(f'<li><a href="play/{p}.html">{p}</a></li>' for p in participants)

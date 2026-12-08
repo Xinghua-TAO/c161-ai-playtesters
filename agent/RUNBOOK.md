@@ -11,14 +11,16 @@
 2. Note the model ChatGPT Work shows, if any. It goes in the `model` column of
    `data/ai_scores.csv`.
 
-## Each trial (follow `data/ai_run_order.csv` from run_order 1 to 40)
+## Each trial (follow `agent/TRIAL_PROMPTS.md`, Run 1 to Run 40)
 
 1. Start a **new chat** and choose **Work** instead of Chat before typing.
 2. Paste the prompt from [`PROMPT.md`](PROMPT.md), with this row's `session_id` and `url` filled in.
 3. Wait until the agent finishes. If it asks something, send only the fixed reply in `PROMPT.md`.
-4. Check that the answer ends with the `SCORES:` line. If the game didn't load, or the agent
-   didn't really play, write that down. Then run the trial again in another new chat, using the
-   same session ID with `-retry` added (for example `2048-cb0c-T3-retry`). Report both runs.
+4. Check that the answer ends with the `SCORES:` line, and that the game started fresh (level 1 or
+   a new board). If something went wrong, log it in [`DEVIATIONS.md`](DEVIATIONS.md). Then run the
+   trial again in a new chat with the prompt from `python3 tools/make_trial_prompts.py --retry <session_id>`.
+   Its session ID and URL end in `-retry`, so it starts with clean saved data. Never rerun a trial
+   because of its scores.
 5. Copy the chat's **Share** link and keep it with the session ID.
 
 The original and the modified trials are interleaved in a random order (seed 161), so a

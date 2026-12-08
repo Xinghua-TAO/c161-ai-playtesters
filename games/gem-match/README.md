@@ -13,7 +13,8 @@ Changed in: `modified/game.js`: `moves = 30` and the initial `movesEl.textConten
 ## Hosting change made to both versions
 
 Both `original/` and `modified/` load one extra script at the top of `index.html`. It puts a
-per-version prefix on `localStorage` keys, so the two versions don't share saved games or best
-scores on the shared playtest site. It changes nothing visible.
+per-version and per-session prefix on `localStorage` keys (the session comes from the `?s=` URL parameter: the
+AI trial ID or the participant ID). So no two versions, trials or participants share saved games or
+best scores on the shared playtest site, even in a browser that keeps its data between sessions. It changes nothing visible.
 
 Compare the two versions with: `diff -r games/gem-match/original games/gem-match/modified`
