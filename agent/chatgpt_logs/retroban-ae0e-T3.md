@@ -26,7 +26,7 @@ SCORES: engagement=<1-10>; functionality=<1-10>; continue=<1-10>
 ## follow-up messages
 
 Continue this chat
-(the ChatGPT interface showed a "Continue this chat" button between the prompt and the response; recorded as copied)
+(the ChatGPT interface showed a "Continue this chat" button between the prompt and the response; recorded as copied). The operator typed no message; this is interface text, not a follow-up.
 
 ## assistant (final response)
 
