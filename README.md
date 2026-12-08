@@ -65,8 +65,8 @@ Participants are identified only as P01–P06 in this repository.
 
 **AI.** ChatGPT in **agent mode**. It plays the game in its own browser with mouse and
 keyboard. That makes 4 games × 2 versions × 5 independent trials = 40 trials. Each trial was
-a new chat with ChatGPT memory and chat history turned off, so no gameplay or rating carried
-over. Trials ran in a shuffled order (`data/ai_run_order.csv`). The prompt is in
+a new chat with ChatGPT memory turned off ("Enable memory" off) and no custom instructions,
+so no gameplay or rating carried over. Trials ran in a shuffled order (`data/ai_run_order.csv`). The prompt is in
 `agent/PROMPT.md`, and the full logs are in `agent/chatgpt_logs/`.
 
 **Independence of agents.** The game modifications were made with **Claude Code (Claude Opus 5.5)**.

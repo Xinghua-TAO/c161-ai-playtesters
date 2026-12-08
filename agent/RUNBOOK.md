@@ -2,8 +2,12 @@
 
 ## Before the first trial
 
-1. In ChatGPT, open **Settings → Personalization** and turn **off** "Reference saved memories"
-   and "Reference chat history". Then no trial can see an earlier game or rating.
+1. In ChatGPT (chatgpt.com), open **Settings → Personalization**:
+   - turn **off** "Enable memory" (under *ChatGPT memory*), so no trial can see an earlier
+     chat, game or rating;
+   - turn **off** "Reference record history";
+   - leave **Custom instructions** empty, so nothing extra is added to the prompt.
+   Style and tone settings are left at their defaults.
 2. Note the model ChatGPT shows for agent mode. It goes in the `model` column of
    `data/ai_scores.csv`.
 
