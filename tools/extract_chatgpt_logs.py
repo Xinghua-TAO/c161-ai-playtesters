@@ -49,7 +49,7 @@ def text_of(msg):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("export", help="conversations.json from the ChatGPT data export")
-    ap.add_argument("--model", default="", help="model name shown in ChatGPT agent mode")
+    ap.add_argument("--model", default="", help="model name shown in ChatGPT Work")
     args = ap.parse_args()
 
     plan = {r["session_id"]: r for r in csv.DictReader(open(ROOT / "data" / "ai_run_order.csv"))}

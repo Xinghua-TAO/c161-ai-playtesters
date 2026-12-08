@@ -1,7 +1,7 @@
-# AI playtester prompt (ChatGPT agent mode)
+# AI playtester prompt (ChatGPT Work)
 
-The A/B testing agent is **ChatGPT in agent mode**: it opens the game in its own browser and
-plays it with mouse and keyboard. It is independent of the agent that made the game
+The A/B testing agent is **ChatGPT Work** (OpenAI's agent in ChatGPT, which replaced the older
+"agent mode"): it opens the game in its own cloud browser and plays it with mouse and keyboard. It is independent of the agent that made the game
 modifications (Claude Code, Claude Opus 5.5), so the tester knows nothing about what was changed.
 
 Each trial uses **one new chat** for **one version** of one game. Copy the prompt below and

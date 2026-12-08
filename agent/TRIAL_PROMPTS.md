@@ -1,6 +1,6 @@
 # The 40 AI trial prompts, ready to paste
 
-Generated from `agent/PROMPT.md` and `data/ai_run_order.csv`. Run them in this order; use **one new ChatGPT chat in agent mode per trial**. The game and version are listed here for record keeping only and are **not** part of the prompt.
+Generated from `agent/PROMPT.md` and `data/ai_run_order.csv`. Run them in this order; use **one new ChatGPT Work chat per trial**. The game and version are listed here for record keeping only and are **not** part of the prompt.
 
 ## Run 1: water-sort-32b1-T1
 

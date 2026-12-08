@@ -8,12 +8,12 @@
    - turn **off** "Reference record history";
    - leave **Custom instructions** empty, so nothing extra is added to the prompt.
    Style and tone settings are left at their defaults.
-2. Note the model ChatGPT shows for agent mode. It goes in the `model` column of
+2. Note the model ChatGPT Work shows, if any. It goes in the `model` column of
    `data/ai_scores.csv`.
 
 ## Each trial (follow `data/ai_run_order.csv` from run_order 1 to 40)
 
-1. Start a **new chat** and switch on **agent mode**.
+1. Start a **new chat** and choose **Work** instead of Chat before typing.
 2. Paste the prompt from [`PROMPT.md`](PROMPT.md), with this row's `session_id` and `url` filled in.
 3. Wait until the agent finishes. If it asks something, send only the fixed reply in `PROMPT.md`.
 4. Check that the answer ends with the `SCORES:` line. If the game didn't load, or the agent
