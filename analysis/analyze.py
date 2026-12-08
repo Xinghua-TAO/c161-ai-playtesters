@@ -78,7 +78,7 @@ def load_ai(data):
     if "excluded" in a:   # runs replaced for a procedural reason (agent/DEVIATIONS.md)
         a = a[a["excluded"].fillna("").astype(str).str.strip() == ""].copy()
     # a retry replaces the failed run of the same trial
-    a["base"] = a["session_id"].str.replace(r"-retry$", "", regex=True)
+    a["base"] = a["session_id"].str.replace(r"-retry\d*$", "", regex=True)
     a = a.sort_values("retry").groupby("base").tail(1)
     a[CATS + ["total"]] = a[CATS + ["total"]].apply(pd.to_numeric)
     return a

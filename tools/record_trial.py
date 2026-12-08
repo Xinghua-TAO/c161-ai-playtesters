@@ -36,7 +36,7 @@ def main():
     ap.add_argument("--date", default=dt.date.today().isoformat())
     a = ap.parse_args()
 
-    base = a.session_id[:-len("-retry")] if a.session_id.endswith("-retry") else a.session_id
+    base = re.sub(r"-retry\d*$", "", a.session_id)   # -retry, -retry2, ...
     plan = {r["session_id"]: r for r in csv.DictReader(open(ROOT / "data" / "ai_run_order.csv"))}[base]
     url = a.url or plan["url"].split("?s=")[0] + "?s=" + a.session_id
     response = a.response.read_text().strip()
@@ -63,7 +63,7 @@ def main():
     e, f, c = (int(s.group(i)) for i in (1, 2, 3)) if s else ("", "", "")
     rows.append({"game": plan["game"], "version": plan["version"], "trial": plan["trial"],
                  "session_id": a.session_id, "run_order": plan["run_order"],
-                 "retry": a.session_id.endswith("-retry"), "excluded": a.excluded,
+                 "retry": base != a.session_id, "excluded": a.excluded,
                  "engagement": e, "functionality": f, "continue_playing": c,
                  "total": (e + f + c) if s else "", "model": a.model, "date": a.date,
                  "log_file": f"agent/chatgpt_logs/{a.session_id}.md", "log_source": "copied from ChatGPT interface"})

@@ -10,6 +10,8 @@ its scores. Replaced runs stay in `agent/chatgpt_logs/` and are left out of the 
 | 2 | (no ID) | The prompt was pasted without its first line (`Playtest session ID: ...`). | Not used. Rerun. |
 | 2 | 2048-f82f-T1 | The game opened on the unfinished board from the run above (194 moves, 2,588 points). The ChatGPT Work cloud browser keeps website data between chats, so that run's saved game was restored. The trial did not start from a fresh game. | Not used. Fixed the hosting script: saved data is now kept separately for each `?s=` session ID, and every trial URL carries its own ID. Rerun as `2048-f82f-T1-retry`. |
 | 5 | 2048-f82f-T2 | ChatGPT Work's browser session was cancelled after about 60 s (18 moves). The agent declined to rate and wrote `SCORES: engagement=0; functionality=0; continue=0`. | Not used. Rerun as `2048-f82f-T2-retry`. |
+| 29 | 2048-cb0c-T5 (1st chat) | The ChatGPT Work usage limit cut the run off. No ratings were given. | Not used. |
+| 29 | 2048-cb0c-T5 (2nd chat) | The same prompt was pasted again into a new chat. The game opened on the 1st chat's saved, unfinished game (48 moves, 320 points), because both chats used the same `?s=` session ID. | Not used. Rerun as `2048-cb0c-T5-retry`. From now on, a cut-off run is always rerun with a new `-retry` ID. |
 
 ## Notes (not deviations; kept and analysed as normal)
 
