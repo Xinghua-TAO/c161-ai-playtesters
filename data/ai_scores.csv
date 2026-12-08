@@ -5,6 +5,7 @@ water-sort,original,Trial 1,water-sort-32b1-T1,1,False,,8,8,8,24,ChatGPT Work,20
 2048,original,Trial 1,2048-cb0c-T1,3,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T1.md,copied from ChatGPT interface
 gem-match,modified,Trial 1,gem-match-d4d8-T1,4,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T1.md,copied from ChatGPT interface
 2048,modified,Trial 2,2048-f82f-T2,5,False,browser session was cancelled after about 60 s (18 moves); the agent gave no ratings (SCORES all 0); see agent/DEVIATIONS.md,0,0,0,0,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T2.md,copied from ChatGPT interface
+2048,modified,Trial 2,2048-f82f-T2-retry,5,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T2-retry.md,copied from ChatGPT interface
 retroban,modified,Trial 1,retroban-ab72-T1,6,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T1.md,copied from ChatGPT interface
 retroban,original,Trial 1,retroban-ae0e-T1,7,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T1.md,copied from ChatGPT interface
 2048,original,Trial 2,2048-cb0c-T2,8,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T2.md,copied from ChatGPT interface
@@ -15,3 +16,8 @@ gem-match,original,Trial 1,gem-match-fd4a-T1,12,False,,7,8,7,22,ChatGPT Work,202
 2048,modified,Trial 4,2048-f82f-T4,13,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T4.md,copied from ChatGPT interface
 gem-match,modified,Trial 2,gem-match-d4d8-T2,14,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T2.md,copied from ChatGPT interface
 2048,original,Trial 3,2048-cb0c-T3,15,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T3.md,copied from ChatGPT interface
+gem-match,original,Trial 2,gem-match-fd4a-T2,16,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T2.md,copied from ChatGPT interface
+water-sort,modified,Trial 2,water-sort-bd2c-T2,17,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T2.md,copied from ChatGPT interface
+water-sort,modified,Trial 3,water-sort-bd2c-T3,18,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T3.md,copied from ChatGPT interface
+retroban,modified,Trial 2,retroban-ab72-T2,19,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T2.md,copied from ChatGPT interface
+water-sort,original,Trial 2,water-sort-32b1-T2,20,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T2.md,copied from ChatGPT interface
