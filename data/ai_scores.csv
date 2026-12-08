@@ -21,4 +21,6 @@ water-sort,modified,Trial 2,water-sort-bd2c-T2,17,False,,8,8,8,24,ChatGPT Work,2
 water-sort,modified,Trial 3,water-sort-bd2c-T3,18,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T3.md,copied from ChatGPT interface
 retroban,modified,Trial 2,retroban-ab72-T2,19,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T2.md,copied from ChatGPT interface
 water-sort,original,Trial 2,water-sort-32b1-T2,20,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T2.md,copied from ChatGPT interface
+retroban,original,Trial 3,retroban-ae0e-T3,21,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T3.md,copied from ChatGPT interface
 retroban,modified,Trial 3,retroban-ab72-T3,22,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T3.md,copied from ChatGPT interface
+gem-match,original,Trial 3,gem-match-fd4a-T3,23,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T3.md,copied from ChatGPT interface
