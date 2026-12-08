@@ -26,7 +26,19 @@
 The original and the modified trials are interleaved in a random order (seed 161), so a
 change in the agent over the days of testing can't line up with one version.
 
-## After the last trial: save the conversation logs
+## Recording each trial
+
+The ChatGPT data export was slow to arrive, so each trial was recorded from the chat itself. The
+final response (and any follow-up messages) was copied from ChatGPT, then
+
+```bash
+python3 tools/record_trial.py <session_id> response.txt [--followups followups.txt]
+```
+
+writes `agent/chatgpt_logs/<session_id>.md` (the exact prompt plus the copied response) and the
+trial's row in `data/ai_scores.csv`.
+
+## After the last trial: save the conversation logs (if the export arrives)
 
 1. Go to **Settings → Data controls → Export data**. ChatGPT e-mails a zip that contains `conversations.json`.
 2. Run

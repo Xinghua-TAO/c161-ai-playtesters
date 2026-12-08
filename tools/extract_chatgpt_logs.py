@@ -94,8 +94,11 @@ def main():
                      "log_file": f"agent/chatgpt_logs/{sid}.md"})
 
     rows.sort(key=lambda r: (int(r["run_order"] or 999), r["retry"]))
-    fields = ["game", "version", "trial", "session_id", "run_order", "retry", "engagement", "functionality",
-              "continue_playing", "total", "model", "date", "log_file"]
+    fields = ["game", "version", "trial", "session_id", "run_order", "retry", "excluded", "engagement",
+              "functionality", "continue_playing", "total", "model", "date", "log_file", "log_source"]
+    for r in rows:
+        r.setdefault("excluded", "")
+        r.setdefault("log_source", "ChatGPT data export")
     with open(ROOT / "data" / "ai_scores.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()

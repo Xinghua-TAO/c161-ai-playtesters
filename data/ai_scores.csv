@@ -1,0 +1,5 @@
+game,version,trial,session_id,run_order,retry,excluded,engagement,functionality,continue_playing,total,model,date,log_file,log_source
+water-sort,original,Trial 1,water-sort-32b1-T1,1,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T1.md,copied from ChatGPT interface
+2048,modified,Trial 1,2048-f82f-T1,2,False,"game opened on the saved, unfinished board of an earlier attempt (ChatGPT Work's browser keeps website data); see agent/DEVIATIONS.md",8,8,7,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T1.md,copied from ChatGPT interface
+2048,modified,Trial 1,2048-f82f-T1-retry,2,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T1-retry.md,copied from ChatGPT interface
+2048,original,Trial 1,2048-cb0c-T1,3,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T1.md,copied from ChatGPT interface
