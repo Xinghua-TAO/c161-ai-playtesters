@@ -9,3 +9,9 @@ its scores. Replaced runs stay in `agent/chatgpt_logs/` and are left out of the 
 | 1 | water-sort-32b1-T1 | Ran before the per-session `?s=` URL parameter existed (URL without `?s=`). It was the first visit to this version in the ChatGPT Work browser, so there was no saved data, and the game started at level 1. | Kept. |
 | 2 | (no ID) | The prompt was pasted without its first line (`Playtest session ID: ...`). | Not used. Rerun. |
 | 2 | 2048-f82f-T1 | The game opened on the unfinished board from the run above (194 moves, 2,588 points). The ChatGPT Work cloud browser keeps website data between chats, so that run's saved game was restored. The trial did not start from a fresh game. | Not used. Fixed the hosting script: saved data is now kept separately for each `?s=` session ID, and every trial URL carries its own ID. Rerun as `2048-f82f-T1-retry`. |
+
+## Notes (not deviations; kept and analysed as normal)
+
+| Run | Session ID | Note |
+|---|---|---|
+| 10 | retroban-ae0e-T2 | The agent says it "used a route planner based on the visible board" to get past level 1 and to check a sequence on level 3, and that it entered every move itself with the arrow keys. The prompt doesn't forbid this: no page source, no web search, no other sites. It is still a way of playing that human testers don't have, so the report discusses it. |
