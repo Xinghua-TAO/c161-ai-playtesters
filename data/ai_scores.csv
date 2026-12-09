@@ -42,3 +42,5 @@ retroban,modified,Trial 4,retroban-ab72-T4,35,False,,8,8,8,24,ChatGPT Work,2026-
 water-sort,original,Trial 3,water-sort-32b1-T3,36,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T3.md,copied from ChatGPT interface
 retroban,modified,Trial 5,retroban-ab72-T5,37,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T5.md,copied from ChatGPT interface
 water-sort,original,Trial 4,water-sort-32b1-T4,38,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T4.md,copied from ChatGPT interface
+retroban,original,Trial 5,retroban-ae0e-T5,39,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5.md,copied from ChatGPT interface
+retroban,original,Trial 6,retroban-ae0e-T5-chat2,39,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5-chat2.md,copied from ChatGPT interface
