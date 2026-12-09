@@ -38,3 +38,5 @@ gem-match,modified,Trial 3,gem-match-d4d8-T3,31,False,,7,8,6,21,ChatGPT Work,202
 2048,modified,Trial 5,2048-f82f-T5,32,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T5.md,copied from ChatGPT interface
 gem-match,modified,Trial 4,gem-match-d4d8-T4,33,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T4.md,copied from ChatGPT interface
 gem-match,modified,Trial 5,gem-match-d4d8-T5,34,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T5.md,copied from ChatGPT interface
+retroban,modified,Trial 4,retroban-ab72-T4,35,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T4.md,copied from ChatGPT interface
+water-sort,original,Trial 3,water-sort-32b1-T3,36,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T3.md,copied from ChatGPT interface
