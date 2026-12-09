@@ -214,7 +214,7 @@ def main():
                 show[c] = show[c].map(lambda x: f"{x:.3f}")
         parts += ["## Modified − original\n",
                   "Humans: paired difference over the 6 participants, Wilcoxon signed-rank p. "
-                  "AI: difference of the two trial means, Mann-Whitney U p (5 vs 5). "
+                  "AI: difference of the two trial means, Mann-Whitney U p (5 trials per version; 6 for Retroban original, see agent/DEVIATIONS.md). "
                   "With n = 6 and 5 the tests have little power; read p-values as descriptive.\n",
                   md(show), ""]
     if len(h):
