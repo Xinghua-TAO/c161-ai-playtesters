@@ -120,6 +120,13 @@ def compare(h, a, games):
     return pd.DataFrame(rows)
 
 
+def trial_label(a, game):
+    if not len(a):
+        return "0"
+    n = a[a["game"] == game].groupby("version").size()
+    return f"{n.min()}" if n.min() == n.max() else f"{n.min()}–{n.max()}"
+
+
 def fig_totals(h, a, games, out):
     fig, axes = plt.subplots(1, len(games), figsize=(11, 3.6), sharey=True)
     rng = np.random.default_rng(0)
@@ -141,7 +148,7 @@ def fig_totals(h, a, games, out):
                     ax.plot([x - .3, x + .3], [vals.mean()] * 2, color=COLOR[v], lw=2.5, solid_capstyle="round", zorder=3)
                     ax.text(x, vals.mean() + .9, f"{vals.mean():.1f}", ha="center", fontsize=8, color=INK)
         ax.set_xticks([0.5, 3.5], [f"Humans\n(n={h['participant_id'].nunique() if len(h) else 0})",
-                                   f"AI\n({a[a['game'] == g['id']].groupby('version').size().min() if len(a) else 0} trials)"])
+                                   f"AI\n({trial_label(a, g['id'])} trials)"])
         ax.set_title(g["name"], fontsize=10, color=INK)
         ax.set_xlim(-0.7, 4.7)
         ax.set_ylim(3, 31)

@@ -57,7 +57,8 @@ and `agent/PROMPT.md`). Each is a 1–10 score, and the total is out of 30:
 2. Functionality (pros & cons): how well the version works, weighing its pros and cons.
 3. Willingness to continue: how willing the player is to keep playing.
 
-**Humans.** Six people (not the author) who had played neither version of any game. Each
+**Humans.** Six friends and family members of the author. None of them had played these
+games or similar ones before. Each played on a computer through their own rating page, and each
 played both versions of all four games, about 3 minutes per version, and rated each version
 right after playing it. For each game, 3 participants were randomly assigned to play the
 original first and the other 3 the modified version first (`data/assignment.csv`, seed 161).
