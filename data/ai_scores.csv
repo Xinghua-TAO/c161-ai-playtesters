@@ -1,47 +1,47 @@
 game,version,trial,session_id,run_order,retry,excluded,engagement,functionality,continue_playing,total,model,date,log_file,log_source
-water-sort,original,Trial 1,water-sort-32b1-T1,1,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T1.md,copied from ChatGPT interface
-2048,modified,Trial 1,2048-f82f-T1,2,False,"game opened on the saved, unfinished board of an earlier attempt (ChatGPT Work's browser keeps website data); see agent/DEVIATIONS.md",8,8,7,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T1.md,copied from ChatGPT interface
-2048,modified,Trial 1,2048-f82f-T1-retry,2,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T1-retry.md,copied from ChatGPT interface
-2048,original,Trial 1,2048-cb0c-T1,3,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T1.md,copied from ChatGPT interface
-gem-match,modified,Trial 1,gem-match-d4d8-T1,4,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T1.md,copied from ChatGPT interface
-2048,modified,Trial 2,2048-f82f-T2,5,False,browser session was cancelled after about 60 s (18 moves); the agent gave no ratings (SCORES all 0); see agent/DEVIATIONS.md,0,0,0,0,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T2.md,copied from ChatGPT interface
-2048,modified,Trial 2,2048-f82f-T2-retry,5,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T2-retry.md,copied from ChatGPT interface
-retroban,modified,Trial 1,retroban-ab72-T1,6,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T1.md,copied from ChatGPT interface
-retroban,original,Trial 1,retroban-ae0e-T1,7,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T1.md,copied from ChatGPT interface
-2048,original,Trial 2,2048-cb0c-T2,8,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T2.md,copied from ChatGPT interface
-water-sort,modified,Trial 1,water-sort-bd2c-T1,9,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T1.md,copied from ChatGPT interface
-retroban,original,Trial 2,retroban-ae0e-T2,10,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T2.md,copied from ChatGPT interface
-2048,modified,Trial 3,2048-f82f-T3,11,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T3.md,copied from ChatGPT interface
-gem-match,original,Trial 1,gem-match-fd4a-T1,12,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T1.md,copied from ChatGPT interface
-2048,modified,Trial 4,2048-f82f-T4,13,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T4.md,copied from ChatGPT interface
-gem-match,modified,Trial 2,gem-match-d4d8-T2,14,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T2.md,copied from ChatGPT interface
-2048,original,Trial 3,2048-cb0c-T3,15,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T3.md,copied from ChatGPT interface
-gem-match,original,Trial 2,gem-match-fd4a-T2,16,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T2.md,copied from ChatGPT interface
-water-sort,modified,Trial 2,water-sort-bd2c-T2,17,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T2.md,copied from ChatGPT interface
-water-sort,modified,Trial 3,water-sort-bd2c-T3,18,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T3.md,copied from ChatGPT interface
-retroban,modified,Trial 2,retroban-ab72-T2,19,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T2.md,copied from ChatGPT interface
-water-sort,original,Trial 2,water-sort-32b1-T2,20,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T2.md,copied from ChatGPT interface
-retroban,original,Trial 3,retroban-ae0e-T3,21,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T3.md,copied from ChatGPT interface
-retroban,modified,Trial 3,retroban-ab72-T3,22,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T3.md,copied from ChatGPT interface
-gem-match,original,Trial 3,gem-match-fd4a-T3,23,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T3.md,copied from ChatGPT interface
-water-sort,modified,Trial 4,water-sort-bd2c-T4,24,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T4.md,copied from ChatGPT interface
-retroban,original,Trial 4,retroban-ae0e-T4,25,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T4.md,copied from ChatGPT interface
-gem-match,original,Trial 4,gem-match-fd4a-T4,26,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T4.md,copied from ChatGPT interface
-2048,original,Trial 4,2048-cb0c-T4,27,False,"the game opened on a saved, unfinished game (1,060 points) left by an earlier chat with the same session ID; see agent/DEVIATIONS.md",8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T4.md,copied from ChatGPT interface
-2048,original,Trial 4,2048-cb0c-T4-retry,27,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T4-retry.md,copied from ChatGPT interface
-gem-match,original,Trial 5,gem-match-fd4a-T5,28,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T5.md,copied from ChatGPT interface
-2048,original,Trial 5,2048-cb0c-T5,29,False,"a second chat with the same session ID: the first chat was cut off by the usage limit, and its saved game (48 moves, 320 points) was resumed here; see agent/DEVIATIONS.md",8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T5.md,copied from ChatGPT interface
-2048,original,Trial 5,2048-cb0c-T5-retry,29,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-cb0c-T5-retry.md,copied from ChatGPT interface
-water-sort,modified,Trial 5,water-sort-bd2c-T5,30,False,started at level 6: levels 1-5 had been cleared by an earlier chat with the same session ID and were kept as saved progress; see agent/DEVIATIONS.md,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T5.md,copied from ChatGPT interface
-water-sort,modified,Trial 5,water-sort-bd2c-T5-retry,30,True,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T5-retry.md,copied from ChatGPT interface
-gem-match,modified,Trial 3,gem-match-d4d8-T3,31,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T3.md,copied from ChatGPT interface
-2048,modified,Trial 5,2048-f82f-T5,32,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/2048-f82f-T5.md,copied from ChatGPT interface
-gem-match,modified,Trial 4,gem-match-d4d8-T4,33,False,,7,8,6,21,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T4.md,copied from ChatGPT interface
-gem-match,modified,Trial 5,gem-match-d4d8-T5,34,False,,7,8,7,22,ChatGPT Work,2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T5.md,copied from ChatGPT interface
-retroban,modified,Trial 4,retroban-ab72-T4,35,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T4.md,copied from ChatGPT interface
-water-sort,original,Trial 3,water-sort-32b1-T3,36,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T3.md,copied from ChatGPT interface
-retroban,modified,Trial 5,retroban-ab72-T5,37,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ab72-T5.md,copied from ChatGPT interface
-water-sort,original,Trial 4,water-sort-32b1-T4,38,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T4.md,copied from ChatGPT interface
-retroban,original,Trial 5,retroban-ae0e-T5,39,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5.md,copied from ChatGPT interface
-retroban,original,Trial 6,retroban-ae0e-T5-chat2,39,False,,8,7,8,23,ChatGPT Work,2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5-chat2.md,copied from ChatGPT interface
-water-sort,original,Trial 5,water-sort-32b1-T5,40,False,,8,8,8,24,ChatGPT Work,2026-12-08,agent/chatgpt_logs/water-sort-32b1-T5.md,copied from ChatGPT interface
+water-sort,original,Trial 1,water-sort-32b1-T1,1,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-32b1-T1.md,copied from ChatGPT interface
+2048,modified,Trial 1,2048-f82f-T1,2,False,"game opened on the saved, unfinished board of an earlier attempt (ChatGPT Work's browser keeps website data); see agent/DEVIATIONS.md",8,8,7,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T1.md,copied from ChatGPT interface
+2048,modified,Trial 1,2048-f82f-T1-retry,2,True,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T1-retry.md,copied from ChatGPT interface
+2048,original,Trial 1,2048-cb0c-T1,3,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T1.md,copied from ChatGPT interface
+gem-match,modified,Trial 1,gem-match-d4d8-T1,4,False,,7,8,7,22,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T1.md,copied from ChatGPT interface
+2048,modified,Trial 2,2048-f82f-T2,5,False,browser session was cancelled after about 60 s (18 moves); the agent gave no ratings (SCORES all 0); see agent/DEVIATIONS.md,0,0,0,0,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T2.md,copied from ChatGPT interface
+2048,modified,Trial 2,2048-f82f-T2-retry,5,True,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T2-retry.md,copied from ChatGPT interface
+retroban,modified,Trial 1,retroban-ab72-T1,6,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ab72-T1.md,copied from ChatGPT interface
+retroban,original,Trial 1,retroban-ae0e-T1,7,False,,8,7,8,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T1.md,copied from ChatGPT interface
+2048,original,Trial 2,2048-cb0c-T2,8,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T2.md,copied from ChatGPT interface
+water-sort,modified,Trial 1,water-sort-bd2c-T1,9,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T1.md,copied from ChatGPT interface
+retroban,original,Trial 2,retroban-ae0e-T2,10,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T2.md,copied from ChatGPT interface
+2048,modified,Trial 3,2048-f82f-T3,11,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T3.md,copied from ChatGPT interface
+gem-match,original,Trial 1,gem-match-fd4a-T1,12,False,,7,8,7,22,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T1.md,copied from ChatGPT interface
+2048,modified,Trial 4,2048-f82f-T4,13,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T4.md,copied from ChatGPT interface
+gem-match,modified,Trial 2,gem-match-d4d8-T2,14,False,,7,8,6,21,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T2.md,copied from ChatGPT interface
+2048,original,Trial 3,2048-cb0c-T3,15,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T3.md,copied from ChatGPT interface
+gem-match,original,Trial 2,gem-match-fd4a-T2,16,False,,7,8,7,22,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T2.md,copied from ChatGPT interface
+water-sort,modified,Trial 2,water-sort-bd2c-T2,17,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T2.md,copied from ChatGPT interface
+water-sort,modified,Trial 3,water-sort-bd2c-T3,18,False,,8,7,8,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T3.md,copied from ChatGPT interface
+retroban,modified,Trial 2,retroban-ab72-T2,19,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ab72-T2.md,copied from ChatGPT interface
+water-sort,original,Trial 2,water-sort-32b1-T2,20,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-32b1-T2.md,copied from ChatGPT interface
+retroban,original,Trial 3,retroban-ae0e-T3,21,False,,8,7,8,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T3.md,copied from ChatGPT interface
+retroban,modified,Trial 3,retroban-ab72-T3,22,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ab72-T3.md,copied from ChatGPT interface
+gem-match,original,Trial 3,gem-match-fd4a-T3,23,False,,7,8,6,21,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T3.md,copied from ChatGPT interface
+water-sort,modified,Trial 4,water-sort-bd2c-T4,24,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T4.md,copied from ChatGPT interface
+retroban,original,Trial 4,retroban-ae0e-T4,25,False,,8,7,8,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T4.md,copied from ChatGPT interface
+gem-match,original,Trial 4,gem-match-fd4a-T4,26,False,,7,8,7,22,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T4.md,copied from ChatGPT interface
+2048,original,Trial 4,2048-cb0c-T4,27,False,"the game opened on a saved, unfinished game (1,060 points) left by an earlier chat with the same session ID; see agent/DEVIATIONS.md",8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T4.md,copied from ChatGPT interface
+2048,original,Trial 4,2048-cb0c-T4-retry,27,True,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T4-retry.md,copied from ChatGPT interface
+gem-match,original,Trial 5,gem-match-fd4a-T5,28,False,,7,8,6,21,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-fd4a-T5.md,copied from ChatGPT interface
+2048,original,Trial 5,2048-cb0c-T5,29,False,"a second chat with the same session ID: the first chat was cut off by the usage limit, and its saved game (48 moves, 320 points) was resumed here; see agent/DEVIATIONS.md",8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T5.md,copied from ChatGPT interface
+2048,original,Trial 5,2048-cb0c-T5-retry,29,True,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-cb0c-T5-retry.md,copied from ChatGPT interface
+water-sort,modified,Trial 5,water-sort-bd2c-T5,30,False,started at level 6: levels 1-5 had been cleared by an earlier chat with the same session ID and were kept as saved progress; see agent/DEVIATIONS.md,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T5.md,copied from ChatGPT interface
+water-sort,modified,Trial 5,water-sort-bd2c-T5-retry,30,True,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-bd2c-T5-retry.md,copied from ChatGPT interface
+gem-match,modified,Trial 3,gem-match-d4d8-T3,31,False,,7,8,6,21,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T3.md,copied from ChatGPT interface
+2048,modified,Trial 5,2048-f82f-T5,32,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/2048-f82f-T5.md,copied from ChatGPT interface
+gem-match,modified,Trial 4,gem-match-d4d8-T4,33,False,,7,8,6,21,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T4.md,copied from ChatGPT interface
+gem-match,modified,Trial 5,gem-match-d4d8-T5,34,False,,7,8,7,22,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/gem-match-d4d8-T5.md,copied from ChatGPT interface
+retroban,modified,Trial 4,retroban-ab72-T4,35,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ab72-T4.md,copied from ChatGPT interface
+water-sort,original,Trial 3,water-sort-32b1-T3,36,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-32b1-T3.md,copied from ChatGPT interface
+retroban,modified,Trial 5,retroban-ab72-T5,37,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ab72-T5.md,copied from ChatGPT interface
+water-sort,original,Trial 4,water-sort-32b1-T4,38,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-32b1-T4.md,copied from ChatGPT interface
+retroban,original,Trial 5,retroban-ae0e-T5,39,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5.md,copied from ChatGPT interface
+retroban,original,Trial 6,retroban-ae0e-T5-chat2,39,False,,8,7,8,23,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/retroban-ae0e-T5-chat2.md,copied from ChatGPT interface
+water-sort,original,Trial 5,water-sort-32b1-T5,40,False,,8,8,8,24,"ChatGPT Work (GPT-6.2 Sol, Light)",2026-12-08,agent/chatgpt_logs/water-sort-32b1-T5.md,copied from ChatGPT interface

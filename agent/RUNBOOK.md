@@ -8,7 +8,8 @@
    - turn **off** "Reference record history";
    - leave **Custom instructions** empty, so nothing extra is added to the prompt.
    Style and tone settings are left at their defaults.
-2. Note the model ChatGPT Work shows, if any. It goes in the `model` column of
+2. Note the model ChatGPT Work shows in the chat box. For this study it was **GPT-6.2 Sol** at the
+   **Light** power setting (the default) in every trial. It goes in the `model` column of
    `data/ai_scores.csv`.
 
 ## Each trial (follow `agent/TRIAL_PROMPTS.md`, Run 1 to Run 40)

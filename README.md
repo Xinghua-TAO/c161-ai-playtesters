@@ -63,8 +63,10 @@ right after playing it. For each game, 3 participants were randomly assigned to 
 original first and the other 3 the modified version first (`data/assignment.csv`, seed 161).
 Participants are identified only as P01–P06 in this repository.
 
-**AI.** **ChatGPT Work**, OpenAI's agent in ChatGPT. It plays the game in its own cloud browser with mouse and
-keyboard. That makes 4 games × 2 versions × 5 independent trials = 40 trials. Each trial was
+**AI.** **ChatGPT Work**, OpenAI's agent in ChatGPT, with the model **GPT-6.2 Sol** at the **Light** power
+setting (the default shown in the Work chat box; the same for every trial). It plays the game in its own cloud
+browser with mouse and keyboard. That makes 4 games × 2 versions × 5 independent trials = 40 trials (41 kept:
+Retroban original has 6, see `agent/DEVIATIONS.md`). Each trial was
 a new chat with ChatGPT memory turned off ("Enable memory" off) and no custom instructions,
 so no gameplay or rating carried over. Each trial's URL also carries its own session ID (`?s=`), so it starts with clean saved
 game data. This matters because the ChatGPT Work cloud browser keeps website data between chats.
@@ -73,7 +75,7 @@ Trials ran in a shuffled order (`data/ai_run_order.csv`). Reruns and other devia
 `agent/PROMPT.md`, and the full logs are in `agent/chatgpt_logs/`.
 
 **Independence of agents.** The game modifications were made with **Claude Code (Claude Opus 5.5)**.
-The A/B testing agent is **ChatGPT Work** (OpenAI), a different system. It was told nothing
+The A/B testing agent is **ChatGPT Work with GPT-6.2 Sol** (OpenAI), a different system. It was told nothing
 about the modifications.
 
 ## Reproducing
@@ -89,9 +91,10 @@ python3 tools/make_assignment.py
 python3 tools/build_site.py
 python3 -m http.server -d _site 8000      # open http://localhost:8000/play/P01.html
 
-# 3. AI trials: follow agent/RUNBOOK.md (ChatGPT Work, prompt in agent/PROMPT.md),
-#    then pull the logs and scores out of the ChatGPT data export:
-python3 tools/extract_chatgpt_logs.py path/to/conversations.json --model "<model shown in ChatGPT>"
+# 3. AI trials: follow agent/RUNBOOK.md (ChatGPT Work, GPT-6.2 Sol, Light; prompts in agent/TRIAL_PROMPTS.md).
+#    Record each trial from the copied answer (writes agent/chatgpt_logs/ and data/ai_scores.csv):
+python3 tools/record_trial.py <session_id> response.txt
+#    (or, if the ChatGPT data export is available: tools/extract_chatgpt_logs.py conversations.json --model ...)
 
 # 4. human ratings: put each participant's exported CSV in data/raw_human/P0x.csv
 

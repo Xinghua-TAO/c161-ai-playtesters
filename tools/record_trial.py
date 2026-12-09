@@ -32,7 +32,7 @@ def main():
     ap.add_argument("--followups", type=Path, help="text file with any follow-up messages, in order")
     ap.add_argument("--url", help="URL actually sent, if it differs from data/ai_run_order.csv")
     ap.add_argument("--excluded", default="", help="reason, if this run is not used in the analysis")
-    ap.add_argument("--model", default="ChatGPT Work")
+    ap.add_argument("--model", default="ChatGPT Work (GPT-6.2 Sol, Light)")
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--row-id", help="ID for the log file and data row, when it must differ from the session ID "
                     "in the prompt (e.g. a second chat that used the same prompt)")
@@ -50,7 +50,7 @@ def main():
         raise SystemExit("no SCORES line in the response")
 
     log = [f"# {rid}", "",
-           f"- Tool: {a.model} (new chat, memory off, no custom instructions)",
+           f"- Tool: {a.model}; new chat, memory off, no custom instructions",
            f"- Date: {a.date}",
            "- Source: the prompt below is the exact text that was pasted. The response was copied from the "
            "ChatGPT interface, because the ChatGPT data export was not available in time.",

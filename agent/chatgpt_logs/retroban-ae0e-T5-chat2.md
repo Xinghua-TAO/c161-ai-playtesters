@@ -1,6 +1,6 @@
 # retroban-ae0e-T5-chat2
 
-- Tool: ChatGPT Work (new chat, memory off, no custom instructions)
+- Tool: ChatGPT Work (GPT-6.2 Sol, Light); new chat, memory off, no custom instructions
 - Date: 2026-12-08
 - Source: the prompt below is the exact text that was pasted. The response was copied from the ChatGPT interface, because the ChatGPT data export was not available in time.
 - Note: The same prompt was run in two separate chats (see agent/DEVIATIONS.md). Both are kept. This is the second chat as pasted by the operator, labelled Trial 6.

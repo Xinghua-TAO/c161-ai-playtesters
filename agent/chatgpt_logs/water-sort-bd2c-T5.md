@@ -1,6 +1,6 @@
 # water-sort-bd2c-T5
 
-- Tool: ChatGPT Work (new chat, memory off, no custom instructions)
+- Tool: ChatGPT Work (GPT-6.2 Sol, Light); new chat, memory off, no custom instructions
 - Date: 2026-12-08
 - Source: the prompt below is the exact text that was pasted. The response was copied from the ChatGPT interface, because the ChatGPT data export was not available in time.
 - **Excluded from the analysis:** started at level 6: levels 1-5 had been cleared by an earlier chat with the same session ID and were kept as saved progress; see agent/DEVIATIONS.md
